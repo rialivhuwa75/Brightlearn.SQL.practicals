@@ -1,1 +1,1 @@
-# Brightlearn.SQL.practicals
+# Brightlearn.SQL.Portfolio 
